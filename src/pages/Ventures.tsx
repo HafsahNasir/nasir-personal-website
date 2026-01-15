@@ -15,6 +15,11 @@ const ventures: VentureItem[] = [
     description: "Novallect Information Technology is a Dubai-based enterprise consulting firm specializing in SAP solutions, digital transformation, ERP optimization, and large-scale business process improvement. We draw on more than two decades of hands-on experience with multinational corporations to help organizations upgrade their systems, streamline operations, strengthen governance, and modernize their technology landscape.",
   },
   {
+    company: "Anwaar Group",
+    role: "Director",
+    description: "As Associate Director with Anwaar Group, I advise on enterprise-wide, technology-driven transformation, guiding leadership through strategic planning, operational optimisation, and finance-centric initiatives. My work supports the organisation in building future-ready capabilities and realising measurable business outcomes.",
+  },
+  {
     company: "Munaafa Investments (Private) Limited",
     role: "Co-founder and Director",
     description: "Munaafa Investments (Private) Limited is Licensed by the Securities and Exchange Commission of Pakistan (SECP) to Act as a Securities Adviser and Futures Adviser. Munaafa Investments is a New-Age Advisory Firm That Provides Best Investment Advisory Service To High-Achieving Professionals In Their Mid-Career.",
@@ -25,11 +30,7 @@ const ventures: VentureItem[] = [
     subtitle: "(Member Firm of Allinial Group)",
     description: "As Executive Director & Head of ERP, I lead SAP-driven transformations across multi-entity groups end-to-end — from blueprinting through post-go-live optimisation. My focus is on harmonising and optimising business processes, delivering scalable ERP rollouts, and developing high-performing teams to drive sustainable digital change.",
   },
-  {
-    company: "Anwaar Group",
-    role: "Director",
-    description: "As Associate Director with Anwaar Group, I advise on enterprise-wide, technology-driven transformation, guiding leadership through strategic planning, operational optimisation, and finance-centric initiatives. My work supports the organisation in building future-ready capabilities and realising measurable business outcomes.",
-  },
+
 ];
 
 const Ventures: React.FC = () => {
