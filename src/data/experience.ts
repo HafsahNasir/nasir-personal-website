@@ -13,7 +13,7 @@ export const experienceData: ExperienceItem[] = [
     role: "Senior Vice President – Finance",
     company: "Binzagr Company",
     location: "Jeddah, KSA",
-    period: "2019 – Present",
+    period: "2019 – 2024",
     bullets: [
       "Lead finance function for a large regional group with multi-billion SAR turnover.",
       "Partner with CEO and Board on strategy, capital allocation, and performance management.",
