@@ -56,7 +56,7 @@ const Hero: React.FC = () => {
           <ul className="space-y-3 text-sm text-slate-200">
             <li className="flex items-start gap-2 group-hover:translate-x-1 transition-transform duration-200">
               <span className="text-emerald-400 mt-0.5">▹</span>
-              <span>20+ years in finance & ERP</span>
+              <span>25+ years in finance & ERP</span>
             </li>
             <li className="flex items-start gap-2 group-hover:translate-x-1 transition-transform duration-200" style={{transitionDelay: '0.05s'}}>
               <span className="text-emerald-400 mt-0.5">▹</span>

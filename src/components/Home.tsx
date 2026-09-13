@@ -19,7 +19,7 @@ const Home: React.FC = () => {
 
       {/* Overview paragraph */}
       <p className="text-xl text-slate-300/90 max-w-2xl text-center leading-relaxed animate-slide-in-left" style={{animationDelay: '0.2s'}}>
-        Finance & SAP transformation leader with over 20 years of experience driving ERP-enabled change, 
+        Finance & SAP transformation leader with over 25 years of experience driving ERP-enabled change, 
         strengthening financial controls, and partnering with leadership to deliver sustainable performance 
         improvements across complex organizations in the GCC region.
       </p>

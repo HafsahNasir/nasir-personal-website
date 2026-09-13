@@ -8,7 +8,7 @@ const Summary: React.FC = () => {
       
       <div className="mt-8 space-y-6 text-slate-300/90 leading-relaxed">
         <p>
-          Seasoned finance and SAP transformation leader with over 20 years of experience 
+          Seasoned finance and SAP transformation leader with over 25 years of experience 
           driving ERP-enabled change, strengthening financial controls, and partnering with 
           leadership to deliver sustainable performance improvements.
         </p>
@@ -53,7 +53,7 @@ const Summary: React.FC = () => {
             <ul className="space-y-2 text-sm">
               <li className="flex items-start gap-2">
                 <span className="text-emerald-400 mt-1">▹</span>
-                <span>20+ years in finance & ERP leadership</span>
+                <span>25+ years in finance & ERP leadership</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-emerald-400 mt-1">▹</span>
